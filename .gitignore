@@ -1,0 +1,36 @@
+# Secretos (solo se sube .env.example)
+.env
+*.env
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Vite
+node_modules/
+dist/
+
+# Pesos del modelo
+modelos/
+*.pth
+
+# Datos médicos y resultados: nunca al repositorio
+datos/
+*.dcm
+*.nrrd
+*.nii
+*.nii.gz
+*.stl
+*.mcs
+*.zip
+
+# Editor y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
