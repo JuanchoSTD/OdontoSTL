@@ -1,0 +1,4 @@
+# Solo para desarrollar; el contenedor del worker instala únicamente requirements.txt.
+# Se instala con el venv activado y después de requirements.txt:
+#   pip install -r requirements-dev.txt
+ipykernel==7.4.0

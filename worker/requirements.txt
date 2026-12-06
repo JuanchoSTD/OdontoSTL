@@ -1,0 +1,4 @@
+# PyTorch se instala antes y aparte, con la wheel de CUDA, con el venv activado:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu130
+torch==2.14.1
+nnunetv2==2.8.1
