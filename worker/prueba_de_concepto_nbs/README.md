@@ -16,6 +16,8 @@ pip install torch --index-url https://download.pytorch.org/whl/cu130
 pip install -r requirements.txt
 # jupyter
 pip install ipykernel 
+# para montarlo como un servidor web local (esto no es necesario si se visualiza en VS Code)
+pip install notebook
 ```
 
 
